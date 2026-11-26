@@ -1,12 +1,6 @@
 from enigma.constants import ALPHABET, ROTOR_WIRINGS, ROTOR_NOTCHES
 
 class Rotor:
-    """
-    Represents one Enigma rotor.
-
-    position: visible rotor window letter (A-Z)
-    ring_setting: ring setting letter (A-Z)
-    """
 
     def __init__(self, name, position="A", ring_setting="A"):
         if name not in ROTOR_WIRINGS:
