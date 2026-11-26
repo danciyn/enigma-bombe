@@ -2,17 +2,6 @@ from enigma.constants import ALPHABET
 
 
 class Plugboard:
-    """
-    Enigma plugboard (Steckerbrett).
-
-    Example:
-        Plugboard("AV BS CG")
-
-    This connects:
-        A <-> V
-        B <-> S
-        C <-> G
-    """
 
     def __init__(self, connections=""):
         self.mapping = list(range(26))
